@@ -1,1 +1,1 @@
-Welcome to the raveland wiki!
+# Welcome to the RaveLand!
