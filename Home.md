@@ -4,7 +4,7 @@
 
 Database Tables and Relationships
 
-## [Features List](https://github.com/JYi97/raveland/wiki/Features-List)
+## [Features List](https://github.com/JYi97/raveland/wiki/Feature-List)
 
 Major CRUD Features List
 
